@@ -1,0 +1,6 @@
+Student-Marks-Prediction/
+│── dataset/
+│   └── student_marks_dataset.csv
+│── src/
+│   └── model.py
+│── README.md
